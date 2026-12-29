@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<title>RowPulse · Rolling shutter analysis</title>
+</head>
+<body>
+<header><nav><strong><svg width="33" height="33" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1736a4"/><path d="M6 8h12m-12 5h20M6 18h14M6 23h8" stroke="#fff" stroke-width="3"/><path d="M22 23h4" stroke="#acffb8" stroke-width="3"/></svg>RowPulse</strong><button id="help">Guide</button><button id="lang" lang="zh-Hans">简体中文</button></nav></header>
+<main>
+<div class="top"><div><div class="cap" id="type"></div><h1 id="title">Rolling shutter banding</h1></div>
+<div class="tools"><select id="sample" disabled aria-label="Example"><option value="rig">Studio rig</option><option value="sensor">35 µs sensor</option><option value="custom" hidden>Custom</option></select><button id="edit" disabled>Edit setup</button></div></div>
+<p id="intro"></p><p role="alert" id="error"></p>
+<div id="board" hidden>
+<section id="stats" aria-labelledby="title"></section>
+<div class="layout">
+<div class="left">
+<section class="viewer" aria-labelledby="viewerTitle">
+<div class="row"><h2 id="viewerTitle"></h2><button id="restore"></button></div>
+<div class="mobile"><select id="compare" aria-label="Selected exposure"></select></div>
+<div class="pair">
+<figure><figcaption id="leftTitle"></figcaption><canvas width="720" height="460" id="a" role="img" aria-labelledby="leftTitle"></canvas><div id="leftValue"></div></figure>
+<figure><figcaption id="rightTitle"></figcaption><canvas width="720" height="460" id="b" role="img" aria-labelledby="rightTitle"></canvas><div id="rightValue"></div></figure>
+</div>
+<p id="scope"></p>
+<div class="row"><label for="shift" id="phaseLabel"></label><output for="shift" id="phaseValue"></output></div>
+<input type="range" id="shift" min="0" max="10000" step="1" value="0">
+<div class="row"><label for="probe" id="probeLabel"></label><output id="probeValue" for="probe"></output></div>
+<input type="range" id="probe" min="0" step="1" value="0">
+<div id="legend"></div></section>
+<section id="proof" aria-live="polite"></section>
+</div>
+<aside>
+<section><h2 id="options"></h2><p id="pick"></p><div id="list"></div><p id="scale"></p></section>
+<section><h2 id="save"></h2><p id="downloadHint"></p><div class="tools"><button id="file"></button><button id="json"></button><button id="csv"></button></div></section>
+</aside>
+</div></div>
+<footer id="footer"></footer>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle"><h2 id="guideTitle"></h2><div id="notes"></div><button id="close" autofocus>Close</button></dialog>
+<dialog id="editor" aria-labelledby="editTitle">
+<form id="form" novalidate><h2 id="editTitle"></h2><p id="editHint"></p>
+<label><span id="loadText"></span><input type="file" id="load" accept=".json,application/json"></label>
+<div class="grid">
+<label><span id="heightText"></span><input id="height" maxlength="12" inputmode="numeric"></label>
+<label><span id="limitText"></span><input id="limit" maxlength="12" inputmode="numeric"></label>
+<label><span id="loText"></span><input id="lo" maxlength="12" inputmode="numeric"></label>
+<label><span id="hiText"></span><input id="hi" maxlength="12" inputmode="numeric"></label>
+</div>
+<label><span id="lightsText"></span><textarea maxlength="2048" rows="4" id="lights" spellcheck="false"></textarea></label>
+<label><span id="exposuresText"></span><textarea maxlength="2048" rows="2" id="exposures" spellcheck="false"></textarea></label>
+<p role="alert" id="invalid"></p>
+<div class="tools"><button type="button" id="cancel">Cancel</button><button type="submit" id="apply">Calculate</button></div></form>
+</dialog>
+<script type="module" src="./app.mjs"></script>
+</body></html>
