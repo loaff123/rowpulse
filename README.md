@@ -1,6 +1,6 @@
 # RowPulse
 
-[简体中文](#简体中文)
+[Open RowPulse](https://loaff123.github.io/rowpulse/) · [简体中文](#简体中文)
 
 In the three-light example, extending the exposure from 3.1 to 4 ms raises the worst row difference from **1.61% to 6.86%** of full power. The shortest setting within a 3.5% limit is 3 ms.
 
