@@ -1,0 +1,1061 @@
+{
+  "seed": 1380996941,
+  "design": "Synthetic only. Xorshift32, 120 jobs per group. One JS thread, no timeout. 30 warmups. All 120 method orders once per group. Only full computes witnesses. Times exclude comparison checks. Randomized pools ordinary, shortROI and wide. Cycles, otherLamp and gridTrap are constructed controls.",
+  "measures": "Equal risk allows different choices. Regret is excess worst spread in basis points of full scale. Over limit includes infeasible jobs. Avoidable means another candidate passes. Underestimated compares the selected setting to its modelled continuous worst case. Unsafe fast counts sampled shortest passing settings that actually fail, including false feasibility.",
+  "all": {
+    "jobs": 720,
+    "feasible": 631,
+    "longest": {
+      "equalRisk": 420,
+      "sameChoice": 297,
+      "overLimit": 243,
+      "avoidable": 154,
+      "meanRegretBp": 164.398776,
+      "maxRegretBp": 2247.529412
+    },
+    "strongest": {
+      "equalRisk": 412,
+      "sameChoice": 412,
+      "overLimit": 257,
+      "avoidable": 168,
+      "meanRegretBp": 276.722135,
+      "maxRegretBp": 3741.895349
+    },
+    "nominal": {
+      "equalRisk": 597,
+      "sameChoice": 597,
+      "overLimit": 209,
+      "avoidable": 120,
+      "meanRegretBp": 87.806237,
+      "maxRegretBp": 548.523207,
+      "underestimated": 208,
+      "unsafeFast": 12,
+      "falseFeasible": 1
+    },
+    "three": {
+      "equalRisk": 600,
+      "sameChoice": 600,
+      "overLimit": 209,
+      "avoidable": 120,
+      "meanRegretBp": 87.716432,
+      "maxRegretBp": 548.523207,
+      "underestimated": 127,
+      "unsafeFast": 0,
+      "falseFeasible": 0
+    }
+  },
+  "randomized": {
+    "jobs": 360,
+    "feasible": 271,
+    "longest": {
+      "equalRisk": 180,
+      "sameChoice": 177,
+      "overLimit": 123,
+      "avoidable": 34,
+      "meanRegretBp": 153.364686,
+      "maxRegretBp": 2247.529412
+    },
+    "strongest": {
+      "equalRisk": 172,
+      "sameChoice": 172,
+      "overLimit": 137,
+      "avoidable": 48,
+      "meanRegretBp": 234.095818,
+      "maxRegretBp": 3741.895349
+    },
+    "nominal": {
+      "equalRisk": 357,
+      "sameChoice": 357,
+      "overLimit": 89,
+      "avoidable": 0,
+      "meanRegretBp": 0.179609,
+      "maxRegretBp": 29.304442,
+      "underestimated": 88,
+      "unsafeFast": 12,
+      "falseFeasible": 1
+    },
+    "three": {
+      "equalRisk": 360,
+      "sameChoice": 360,
+      "overLimit": 89,
+      "avoidable": 0,
+      "meanRegretBp": 0,
+      "maxRegretBp": 0,
+      "underestimated": 7,
+      "unsafeFast": 0,
+      "falseFeasible": 0
+    }
+  },
+  "byGroup": {
+    "ordinary": {
+      "jobs": 120,
+      "feasible": 93,
+      "longest": {
+        "equalRisk": 62,
+        "sameChoice": 59,
+        "overLimit": 39,
+        "avoidable": 12,
+        "meanRegretBp": 108.687272,
+        "maxRegretBp": 1160.723039
+      },
+      "strongest": {
+        "equalRisk": 50,
+        "sameChoice": 50,
+        "overLimit": 46,
+        "avoidable": 19,
+        "meanRegretBp": 316.060271,
+        "maxRegretBp": 3741.895349
+      },
+      "nominal": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 27,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0,
+        "underestimated": 11,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      },
+      "three": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 27,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0,
+        "underestimated": 0,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      }
+    },
+    "shortROI": {
+      "jobs": 120,
+      "feasible": 85,
+      "longest": {
+        "equalRisk": 56,
+        "sameChoice": 56,
+        "overLimit": 47,
+        "avoidable": 12,
+        "meanRegretBp": 222.644916,
+        "maxRegretBp": 2247.529412
+      },
+      "strongest": {
+        "equalRisk": 69,
+        "sameChoice": 69,
+        "overLimit": 46,
+        "avoidable": 11,
+        "meanRegretBp": 202.111226,
+        "maxRegretBp": 3379.785064
+      },
+      "nominal": {
+        "equalRisk": 119,
+        "sameChoice": 119,
+        "overLimit": 35,
+        "avoidable": 0,
+        "meanRegretBp": 0.180009,
+        "maxRegretBp": 21.601059,
+        "underestimated": 52,
+        "unsafeFast": 3,
+        "falseFeasible": 0
+      },
+      "three": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 35,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0,
+        "underestimated": 3,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      }
+    },
+    "wide": {
+      "jobs": 120,
+      "feasible": 93,
+      "longest": {
+        "equalRisk": 62,
+        "sameChoice": 62,
+        "overLimit": 37,
+        "avoidable": 10,
+        "meanRegretBp": 128.761872,
+        "maxRegretBp": 1463.925
+      },
+      "strongest": {
+        "equalRisk": 53,
+        "sameChoice": 53,
+        "overLimit": 45,
+        "avoidable": 18,
+        "meanRegretBp": 184.115958,
+        "maxRegretBp": 3499.578738
+      },
+      "nominal": {
+        "equalRisk": 118,
+        "sameChoice": 118,
+        "overLimit": 27,
+        "avoidable": 0,
+        "meanRegretBp": 0.358817,
+        "maxRegretBp": 29.304442,
+        "underestimated": 25,
+        "unsafeFast": 9,
+        "falseFeasible": 1
+      },
+      "three": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 27,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0,
+        "underestimated": 4,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      }
+    },
+    "cycles": {
+      "jobs": 120,
+      "feasible": 120,
+      "longest": {
+        "equalRisk": 120,
+        "sameChoice": 0,
+        "overLimit": 0,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0
+      },
+      "strongest": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 0,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0
+      },
+      "nominal": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 0,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0,
+        "underestimated": 0,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      },
+      "three": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 0,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0,
+        "underestimated": 0,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      }
+    },
+    "otherLamp": {
+      "jobs": 120,
+      "feasible": 120,
+      "longest": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 0,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0
+      },
+      "strongest": {
+        "equalRisk": 0,
+        "sameChoice": 0,
+        "overLimit": 120,
+        "avoidable": 120,
+        "meanRegretBp": 958.045357,
+        "maxRegretBp": 1100.055279
+      },
+      "nominal": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 0,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0,
+        "underestimated": 0,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      },
+      "three": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 0,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0,
+        "underestimated": 0,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      }
+    },
+    "gridTrap": {
+      "jobs": 120,
+      "feasible": 120,
+      "longest": {
+        "equalRisk": 0,
+        "sameChoice": 0,
+        "overLimit": 120,
+        "avoidable": 120,
+        "meanRegretBp": 526.298594,
+        "maxRegretBp": 548.523207
+      },
+      "strongest": {
+        "equalRisk": 120,
+        "sameChoice": 120,
+        "overLimit": 0,
+        "avoidable": 0,
+        "meanRegretBp": 0,
+        "maxRegretBp": 0
+      },
+      "nominal": {
+        "equalRisk": 0,
+        "sameChoice": 0,
+        "overLimit": 120,
+        "avoidable": 120,
+        "meanRegretBp": 526.298594,
+        "maxRegretBp": 548.523207,
+        "underestimated": 120,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      },
+      "three": {
+        "equalRisk": 0,
+        "sameChoice": 0,
+        "overLimit": 120,
+        "avoidable": 120,
+        "meanRegretBp": 526.298594,
+        "maxRegretBp": 548.523207,
+        "underestimated": 120,
+        "unsafeFast": 0,
+        "falseFeasible": 0
+      }
+    }
+  },
+  "examples": {
+    "sameRisk": {
+      "group": "cycles",
+      "job": {
+        "height": 105,
+        "line": [
+          17727,
+          17727
+        ],
+        "lights": [
+          [
+            6063,
+            5586,
+            100
+          ]
+        ],
+        "exposures": [
+          3031,
+          6063,
+          12126,
+          18189
+        ],
+        "limit": 0
+      },
+      "best": 6063,
+      "fast": 6063,
+      "spread": 0,
+      "scale": 606300000,
+      "longest": {
+        "exposure": 18189,
+        "spread": 0,
+        "scale": 1818900000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0
+      },
+      "strongest": {
+        "exposure": 6063,
+        "spread": 0,
+        "scale": 606300000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0
+      },
+      "nominal": {
+        "exposure": 6063,
+        "spread": 0,
+        "scale": 606300000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 0,
+        "fast": 6063,
+        "unsafeFast": false
+      },
+      "three": {
+        "exposure": 6063,
+        "spread": 0,
+        "scale": 606300000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 0,
+        "fast": 6063,
+        "unsafeFast": false
+      }
+    },
+    "otherLamp": {
+      "group": "otherLamp",
+      "job": {
+        "height": 160,
+        "line": [
+          14000,
+          16000
+        ],
+        "lights": [
+          [
+            1440,
+            720,
+            112
+          ],
+          [
+            2160,
+            1080,
+            100
+          ]
+        ],
+        "exposures": [
+          720,
+          1440,
+          1872,
+          2160,
+          2592
+        ],
+        "limit": 1500
+      },
+      "best": 2592,
+      "fast": 2592,
+      "spread": 75456000,
+      "scale": 549504000,
+      "longest": {
+        "exposure": 2592,
+        "spread": 75456000,
+        "scale": 549504000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0
+      },
+      "strongest": {
+        "exposure": 1440,
+        "spread": 72000000,
+        "scale": 305280000,
+        "pass": false,
+        "tie": false,
+        "regretBp": 985.3249475890985
+      },
+      "nominal": {
+        "exposure": 2592,
+        "spread": 75456000,
+        "scale": 549504000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 75456000,
+        "fast": 2592,
+        "unsafeFast": false
+      },
+      "three": {
+        "exposure": 2592,
+        "spread": 75456000,
+        "scale": 549504000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 75456000,
+        "fast": 2592,
+        "unsafeFast": false
+      }
+    },
+    "gridTrap": {
+      "group": "gridTrap",
+      "job": {
+        "height": 16,
+        "line": [
+          26000,
+          78000
+        ],
+        "lights": [
+          [
+            130,
+            65,
+            100
+          ]
+        ],
+        "exposures": [
+          65,
+          91,
+          181,
+          195
+        ],
+        "limit": 3000
+      },
+      "best": 181,
+      "fast": 181,
+      "spread": 5100000,
+      "scale": 18100000,
+      "longest": {
+        "exposure": 195,
+        "spread": 6500000,
+        "scale": 19500000,
+        "pass": false,
+        "tie": false,
+        "regretBp": 515.6537753222836
+      },
+      "strongest": {
+        "exposure": 181,
+        "spread": 5100000,
+        "scale": 18100000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0
+      },
+      "nominal": {
+        "exposure": 195,
+        "spread": 6500000,
+        "scale": 19500000,
+        "pass": false,
+        "tie": false,
+        "regretBp": 515.6537753222836,
+        "estimated": 5200000,
+        "fast": 181,
+        "unsafeFast": false
+      },
+      "three": {
+        "exposure": 195,
+        "spread": 6500000,
+        "scale": 19500000,
+        "pass": false,
+        "tie": false,
+        "regretBp": 515.6537753222836,
+        "estimated": 5200000,
+        "fast": 181,
+        "unsafeFast": false
+      }
+    },
+    "ordinary": {
+      "group": "ordinary",
+      "job": {
+        "height": 41,
+        "line": [
+          16395,
+          16725
+        ],
+        "lights": [
+          [
+            7462,
+            4925,
+            66
+          ],
+          [
+            1891,
+            1645,
+            78
+          ]
+        ],
+        "exposures": [
+          250,
+          500,
+          1000,
+          1667,
+          2000,
+          2500,
+          3333,
+          4000,
+          5000,
+          6250,
+          8000,
+          8333,
+          10000,
+          12500,
+          16667,
+          20000
+        ],
+        "limit": 377
+      },
+      "best": 20000,
+      "fast": 12500,
+      "spread": 63342000,
+      "scale": 2880000000,
+      "longest": {
+        "exposure": 20000,
+        "spread": 63342000,
+        "scale": 2880000000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0
+      },
+      "strongest": {
+        "exposure": 16667,
+        "spread": 63342000,
+        "scale": 2400048000,
+        "pass": true,
+        "tie": false,
+        "regretBp": 43.982221605567894
+      },
+      "nominal": {
+        "exposure": 20000,
+        "spread": 63342000,
+        "scale": 2880000000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 62906400,
+        "fast": 12500,
+        "unsafeFast": false
+      },
+      "three": {
+        "exposure": 20000,
+        "spread": 63342000,
+        "scale": 2880000000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 63342000,
+        "fast": 12500,
+        "unsafeFast": false
+      }
+    },
+    "ordinaryTie": {
+      "group": "ordinary",
+      "job": {
+        "height": 41,
+        "line": [
+          16395,
+          16725
+        ],
+        "lights": [
+          [
+            7462,
+            4925,
+            66
+          ],
+          [
+            1891,
+            1645,
+            78
+          ]
+        ],
+        "exposures": [
+          250,
+          500,
+          1000,
+          1667,
+          2000,
+          2500,
+          3333,
+          4000,
+          5000,
+          6250,
+          8000,
+          8333,
+          10000,
+          12500,
+          16667,
+          20000
+        ],
+        "limit": 377
+      },
+      "best": 20000,
+      "fast": 12500,
+      "spread": 63342000,
+      "scale": 2880000000,
+      "longest": {
+        "exposure": 20000,
+        "spread": 63342000,
+        "scale": 2880000000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0
+      },
+      "strongest": {
+        "exposure": 16667,
+        "spread": 63342000,
+        "scale": 2400048000,
+        "pass": true,
+        "tie": false,
+        "regretBp": 43.982221605567894
+      },
+      "nominal": {
+        "exposure": 20000,
+        "spread": 63342000,
+        "scale": 2880000000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 62906400,
+        "fast": 12500,
+        "unsafeFast": false
+      },
+      "three": {
+        "exposure": 20000,
+        "spread": 63342000,
+        "scale": 2880000000,
+        "pass": true,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 63342000,
+        "fast": 12500,
+        "unsafeFast": false
+      }
+    },
+    "missedPeak": {
+      "group": "shortROI",
+      "job": {
+        "height": 18,
+        "line": [
+          13044,
+          15942
+        ],
+        "lights": [
+          [
+            905,
+            643,
+            77
+          ],
+          [
+            1441,
+            1009,
+            87
+          ],
+          [
+            304,
+            91,
+            93
+          ],
+          [
+            545,
+            398,
+            75
+          ]
+        ],
+        "exposures": [
+          40,
+          125,
+          250,
+          500,
+          625,
+          733,
+          860,
+          950,
+          1000,
+          1100,
+          1250
+        ],
+        "limit": 328
+      },
+      "best": 1100,
+      "fast": null,
+      "spread": 42759000,
+      "scale": 365200000,
+      "longest": {
+        "exposure": 1250,
+        "spread": 50978000,
+        "scale": 415000000,
+        "pass": false,
+        "tie": false,
+        "regretBp": 57.54764512595838
+      },
+      "strongest": {
+        "exposure": 625,
+        "spread": 51333218,
+        "scale": 207500000,
+        "pass": false,
+        "tie": false,
+        "regretBp": 1303.0521270536692
+      },
+      "nominal": {
+        "exposure": 1100,
+        "spread": 42759000,
+        "scale": 365200000,
+        "pass": false,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 42732630,
+        "fast": null,
+        "unsafeFast": false
+      },
+      "three": {
+        "exposure": 1100,
+        "spread": 42759000,
+        "scale": 365200000,
+        "pass": false,
+        "tie": true,
+        "regretBp": 0,
+        "estimated": 42732630,
+        "fast": null,
+        "unsafeFast": false
+      }
+    }
+  },
+  "stress": [
+    {
+      "key": "tight",
+      "job": {
+        "height": 4096,
+        "line": [
+          99990,
+          100000
+        ],
+        "lights": [
+          [
+            101,
+            50,
+            1000
+          ],
+          [
+            103,
+            51,
+            999
+          ],
+          [
+            107,
+            53,
+            998
+          ],
+          [
+            109,
+            54,
+            997
+          ],
+          [
+            113,
+            56,
+            996
+          ],
+          [
+            127,
+            63,
+            995
+          ]
+        ],
+        "exposures": [
+          100000,
+          99089,
+          98178,
+          97267,
+          96356,
+          95445,
+          94534,
+          93623,
+          92712,
+          91801,
+          90890,
+          89979,
+          89068,
+          88157,
+          87246,
+          86335,
+          85424,
+          84513,
+          83602,
+          82691,
+          81780,
+          80869,
+          79958,
+          79047,
+          78136,
+          77225,
+          76314,
+          75403,
+          74492,
+          73581,
+          72670,
+          71759,
+          70848,
+          69937,
+          69026,
+          68115,
+          67204,
+          66293,
+          65382,
+          64471,
+          63560,
+          62649,
+          61738,
+          60827,
+          59916,
+          59005,
+          58094,
+          57183
+        ],
+        "limit": 5
+      },
+      "best": 99089,
+      "fast": 57183,
+      "selected": {
+        "exposure": 99089,
+        "spread": 66766000,
+        "scale": 593047665000,
+        "pass": true,
+        "gap": 11,
+        "delay": 1099890,
+        "phases": [
+          0,
+          0,
+          23110,
+          44110,
+          68000,
+          0
+        ],
+        "bright": 293846190000,
+        "dark": 293779424000
+      }
+    },
+    {
+      "key": "wide",
+      "job": {
+        "height": 4096,
+        "line": [
+          1,
+          100000
+        ],
+        "lights": [
+          [
+            101,
+            50,
+            1000
+          ],
+          [
+            103,
+            51,
+            999
+          ],
+          [
+            107,
+            53,
+            998
+          ],
+          [
+            109,
+            54,
+            997
+          ],
+          [
+            113,
+            56,
+            996
+          ],
+          [
+            127,
+            63,
+            995
+          ]
+        ],
+        "exposures": [
+          100000,
+          99089,
+          98178,
+          97267,
+          96356,
+          95445,
+          94534,
+          93623,
+          92712,
+          91801,
+          90890,
+          89979,
+          89068,
+          88157,
+          87246,
+          86335,
+          85424,
+          84513,
+          83602,
+          82691,
+          81780,
+          80869,
+          79958,
+          79047,
+          78136,
+          77225,
+          76314,
+          75403,
+          74492,
+          73581,
+          72670,
+          71759,
+          70848,
+          69937,
+          69026,
+          68115,
+          67204,
+          66293,
+          65382,
+          64471,
+          63560,
+          62649,
+          61738,
+          60827,
+          59916,
+          59005,
+          58094,
+          57183
+        ],
+        "limit": 5
+      },
+      "best": 99089,
+      "fast": 57183,
+      "selected": {
+        "exposure": 99089,
+        "spread": 66766000,
+        "scale": 593047665000,
+        "pass": true,
+        "gap": 1,
+        "delay": 29000,
+        "phases": [
+          21000,
+          22000,
+          24000,
+          25000,
+          0,
+          34000
+        ],
+        "bright": 293846190000,
+        "dark": 293779424000
+      }
+    }
+  ],
+  "ms": {
+    "longest": {
+      "p50": 0.000421,
+      "p95": 0.001892,
+      "max": 0.055764
+    },
+    "strongest": {
+      "p50": 0.002063,
+      "p95": 0.00652,
+      "max": 0.141362
+    },
+    "nominal": {
+      "p50": 0.024187,
+      "p95": 0.268814,
+      "max": 2.291525
+    },
+    "three": {
+      "p50": 0.068253,
+      "p95": 0.676477,
+      "max": 2.320368
+    },
+    "full": {
+      "p50": 0.043035,
+      "p95": 0.190887,
+      "max": 2.81426
+    },
+    "tight": 10.023818,
+    "wide": 134.544926
+  },
+  "rssKiB": 49456
+}

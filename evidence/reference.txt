@@ -1,0 +1,3 @@
+PASS seed 490137, 604 jobs, 1811 exposures and full row profiles
+60 jobs also checked by exhaustive joint phases, 20 corruptions caught
+290 interior witnesses, 79 with fractional line time in ns
